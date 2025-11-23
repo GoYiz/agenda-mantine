@@ -1,0 +1,5 @@
+{
+  "name": "Agenda.dev Clone (Offline + AI)",
+  "description": "A robust, offline-first task management app inspired by Agenda.dev. Features local storage persistence, scheduled browser notifications for reminders, and optional AI-powered task breakdown.",
+  "requestFramePermissions": []
+}

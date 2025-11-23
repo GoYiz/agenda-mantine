@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agenda Clone (Next.js + Mantine + Dexie/SQLite)</title>
+    <link rel="stylesheet" href="https://esm.sh/@mantine/core@7.16.2/styles.css" />
+    <link rel="stylesheet" href="https://esm.sh/@mantine/dates@7.16.2/styles.css" />
+    <script>
+      // Polyfill process for browser environment
+      window.process = window.process || { env: {} };
+    </script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "dexie": "https://aistudiocdn.com/dexie@^4.2.1",
+    "@mantine/core": "https://aistudiocdn.com/@mantine/core@^8.3.8",
+    "@mantine/hooks": "https://aistudiocdn.com/@mantine/hooks@^8.3.8"
+  }
+}
+</script>
+    <script>
+      try {
+        var localValue = localStorage.getItem('mantine-color-scheme-value');
+        if (localValue === 'dark' || (!localValue && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-mantine-color-scheme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-mantine-color-scheme', 'light');
+        }
+      } catch (e) {}
+    </script>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
